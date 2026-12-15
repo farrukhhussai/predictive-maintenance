@@ -72,4 +72,4 @@ The script prints the tables above and saves `figures/results.png`.
 - [Electrical Engineering × AI projects](https://github.com/farrukhhussai/electrical-ai-projects): 10 projects, including motor fault classification from vibration spectra (FFT)
 - [Safe RL for building HVAC](https://github.com/farrukhhussai/safe-rl-building-hvac): learning control that respects real equipment limits
 
-[Portfolio](https://farrukhhussai.github.io/) · [LinkedIn](https://www.linkedin.com/in/farrukh-hussain-14415647/) · [Kaggle](https://www.kaggle.com/farrukhhussai)
+[Portfolio](https://farrukhhussai.github.io/) · [LinkedIn](https://www.linkedin.com/in/farrukh-hussain-eng/) · [Kaggle](https://www.kaggle.com/farrukhhussai)
